@@ -14,8 +14,9 @@ Names, numbers and companies are fictional. Dana Reyes (CEO), Priya (growth lead
 
 No installs, accounts or network connection needed.
 
-- **Online:** open the GitHub Pages link: `<add link after publishing>`
-- **Locally:** download this folder and double-click `index.html`. It works in any modern browser.
+- **Live app:** https://christinamderhay.github.io/HarborPine/
+- **Code:** https://github.com/christinamderhay/HarborPine
+- **Locally:** download the repository (**Code → Download ZIP**), unzip it, and double-click `index.html`. It works in any modern browser.
 
 The app opens with work already in progress, so every reviewer has something waiting. **Reset demo data** (top right) puts everything back to that starting point. Data is stored in your browser (`localStorage`).
 
